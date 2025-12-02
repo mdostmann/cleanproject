@@ -4,9 +4,9 @@ import de.dhbw.cleanproject.domain.book.Book;
 import java.util.List;
 import java.util.UUID;
 import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.data.jpa.repository.Query;
 
 public interface SpringDataBookRepository extends JpaRepository<Book, UUID> {
 
     List<Book> findBookByIsbn(final String isbn);
-
 }

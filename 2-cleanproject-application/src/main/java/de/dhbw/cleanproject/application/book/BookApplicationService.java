@@ -11,6 +11,7 @@ import java.util.List;
 public class BookApplicationService {
 
     private final BookRepository bookRepository;
+
     @Autowired
     public BookApplicationService(final BookRepository bookRepository) {
         this.bookRepository = bookRepository;

@@ -8,12 +8,12 @@ import org.springframework.stereotype.Repository;
 import java.util.List;
 
 @Repository
-public class BookRepositoryBridge implements BookRepository {
+public class BookRepositoryAdapter implements BookRepository {
 
     private final SpringDataBookRepository springDataBookRepository;
 
     @Autowired
-    public BookRepositoryBridge(final SpringDataBookRepository springDataBookRepository) {
+    public BookRepositoryAdapter(final SpringDataBookRepository springDataBookRepository) {
         this.springDataBookRepository = springDataBookRepository;
     }
 
